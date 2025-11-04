@@ -1,0 +1,16 @@
+# Speed Typing Master - Requirements
+
+# Core dependencies (tkinter is included with Python)
+
+# Optional dependencies for enhanced sound effects
+pygame>=2.5.0
+numpy>=1.24.0
+
+# Note: tkinter is usually pre-installed with Python
+# If tkinter is missing on Linux, install it with:
+#   Ubuntu/Debian: sudo apt-get install python3-tk
+#   Fedora: sudo dnf install python3-tkinter
+#   Arch: sudo pacman -S tk
+
+# The game will run without pygame/numpy, but with basic system beeps
+# For best experience, install pygame and numpy

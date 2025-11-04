@@ -1,0 +1,62 @@
+{
+  "easy": [
+    "The cat sat on the mat.",
+    "A quick brown fox jumps.",
+    "She sells sea shells.",
+    "Time flies like an arrow.",
+    "The sun is shining bright.",
+    "Birds fly in the sky.",
+    "Water is essential for life.",
+    "Music makes me happy.",
+    "Reading books is fun.",
+    "Coffee tastes really good."
+  ],
+  "medium": [
+    "The quick brown fox jumps over the lazy dog.",
+    "Practice makes perfect, so keep trying your best!",
+    "Learning to type fast takes time and dedication.",
+    "Technology has changed the way we communicate today.",
+    "Success comes to those who never give up.",
+    "Every journey begins with a single step forward.",
+    "The early bird catches the worm in the morning.",
+    "Knowledge is power, and education is the key.",
+    "Life is what happens when you're making plans.",
+    "Dream big, work hard, and stay focused always."
+  ],
+  "hard": [
+    "In the midst of winter, I found there was, within me, an invincible summer.",
+    "To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.",
+    "The only way to do great work is to love what you do, and if you haven't found it yet, keep looking.",
+    "It is not the strongest of the species that survives, nor the most intelligent, but the one most responsive to change.",
+    "Success is not final, failure is not fatal: it is the courage to continue that counts in the end.",
+    "The difference between ordinary and extraordinary is that little extra effort you put in every single day.",
+    "Your time is limited, so don't waste it living someone else's life or following their dreams instead of yours.",
+    "The future belongs to those who believe in the beauty of their dreams and work tirelessly to achieve them.",
+    "In three words I can sum up everything I've learned about life: it goes on, no matter what happens.",
+    "The greatest glory in living lies not in never falling, but in rising every time we fall with determination."
+  ],
+  "french_easy": [
+    "Le chat dort sur le lit.",
+    "La vie est belle et courte.",
+    "J'aime le chocolat chaud.",
+    "Le soleil brille aujourd'hui.",
+    "Les oiseaux chantent bien.",
+    "La mer est très bleue.",
+    "Je vais au marché demain.",
+    "Paris est une belle ville.",
+    "Le temps passe très vite.",
+    "La musique adoucit les moeurs."
+  ],
+  "french_medium": [
+    "La pratique régulière améliore les compétences de frappe.",
+    "Apprendre une nouvelle langue demande du temps et de la patience.",
+    "Le courage n'est pas l'absence de peur, mais la capacité de la vaincre.",
+    "Chaque difficulté rencontrée est une opportunité de grandir.",
+    "L'éducation est l'arme la plus puissante pour changer le monde.",
+    "Il faut toujours croire en ses rêves et travailler pour les réaliser.",
+    "La persévérance est la clé du succès dans tous les domaines.",
+    "Les voyages forment la jeunesse et ouvrent l'esprit aux autres cultures.",
+    "Le respect et la gentillesse sont des valeurs essentielles dans la vie.",
+    "L'optimisme est une force qui permet de surmonter les obstacles."
+  ]
+}
