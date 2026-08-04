@@ -1,274 +1,160 @@
 # ⚡ Speed Typing Master
 
-Un jeu interactif pour améliorer votre vitesse de frappe et votre précision !
-
-![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)
+![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=flat&logo=python&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green.svg)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-## 📋 Description
+An interactive typing game to improve your typing speed and accuracy.
 
-Speed Typing Master est un jeu de dactylographie complet qui vous aide à taper plus vite en affichant des phrases aléatoires à reproduire le plus rapidement possible. Le jeu calcule votre vitesse en mots par minute (WPM) et votre taux de précision.
+## 📋 Overview
 
-### 🆕 Nouveau : Mode Progression Mot par Mot !
+Speed Typing Master shows you random phrases to reproduce as quickly as possible,
+measuring your speed in words per minute (WPM) and your accuracy.
 
-Le jeu utilise maintenant un système de **progression mot par mot** :
-- Tapez un mot → il devient **vert** ✅
-- Passez automatiquement au **mot suivant**
-- Le mot actuel est **surligné** pour vous guider 📍
-- Plus fluide et satisfaisant qu'avant !
+The game uses **word-by-word progression**: type a word and it turns green, then
+the next word is highlighted automatically — smoother and more satisfying than
+typing against a static block of text.
 
-## ✨ Fonctionnalités
+## ✨ Features
 
-### 🎯 Fonctionnalités de Base
+### Core
 
-- **Affichage de phrases aléatoires** : Phrases en anglais et français
-- **Chronométrage précis** : Mesure le temps exact de frappe
-- **Calcul du score** :
-  - Vitesse en mots par minute (WPM)
-  - Taux de précision (% de caractères corrects)
-- **Feedback visuel en temps réel** :
-  - Texte vert quand correct
-  - Texte rouge quand incorrect
-- **Sauvegarde des scores** : Historique de vos performances
+- **Precise timing** — measures exact typing time
+- **Scoring** — words per minute (WPM) and accuracy (% of correct characters)
+- **Real-time visual feedback** — green when correct, red when incorrect
+- **Score history** — your performance is saved between sessions
 
-### 🎨 Interface Graphique
+### Interface
 
-- **4 Thèmes visuels** :
-  - 🌙 **Dark Mode** : Fond sombre moderne
-  - ☀️ **Light Mode** : Interface claire et lumineuse
-  - 💚 **Neon** : Style cyberpunk avec néon vert
-  - 🟤 **Retro** : Ambiance vintage
+Four visual themes:
 
-- **Interface intuitive** avec tkinter
-- **Animations et transitions** fluides
-- **Affichage centralisé** des textes
+| Theme | Style |
+|---|---|
+| 🌙 **Dark** | Modern dark background |
+| ☀️ **Light** | Bright, clean interface |
+| 💚 **Neon** | Cyberpunk look with neon green |
+| 🟤 **Retro** | Vintage feel |
 
-### 🔊 Effets Sonores
+Built with Tkinter, with smooth animations and centred text display.
 
-- **Son de succès** : Quand vous complétez une phrase
-- **Son d'erreur** : Quand vous tapez incorrectement
-- **Son des touches** : Feedback auditif subtil (optionnel)
-- Support pygame pour des sons de meilleure qualité
+### Sound effects
 
-### 🎮 Modes de Jeu
+- **Success sound** when you complete a phrase
+- **Error sound** on a mistyped character
+- **Keystroke sound** — subtle audio feedback (optional)
+- pygame support for higher-quality audio
 
-1. **Mode Practice (Entraînement)**
-   - Une phrase à la fois
-   - Résultats détaillés après chaque phrase
-   - Pas de limite de temps
-   - Idéal pour s'améliorer progressivement
+### Game modes
 
-2. **Mode Challenge**
-   - 60 secondes pour taper le maximum de phrases
-   - Score cumulatif
-   - Compétition contre soi-même
-   - Intensité maximale !
+**Practice** — one phrase at a time, detailed results after each, no time limit.
+Best for improving steadily.
 
-### 📊 Niveaux de Difficulté
+**Challenge** — 60 seconds to type as many phrases as possible, with a cumulative
+score. Compete against your own record.
 
-- **Easy (Facile)** : Phrases courtes et simples
-- **Medium (Moyen)** : Phrases avec ponctuation
-- **Hard (Difficile)** : Phrases longues et complexes
+### Difficulty levels
 
-### 🌍 Support Multilingue
+| Level | Content |
+|---|---|
+| **Easy** | Short, simple phrases |
+| **Medium** | Phrases with punctuation |
+| **Hard** | Long, complex phrases |
 
-- **Anglais** : Phrases variées en anglais
-- **Français** : Phrases en français (facile et moyen)
+### Languages
 
-### 🏆 Système de Classement
+Phrases are available in **English** and **French** (easy and medium levels).
 
-- **Meilleur WPM** : Record de vitesse
-- **Meilleure précision** : Record de précision
-- **Historique** : Dernières 50 parties sauvegardées
-- **Statistiques détaillées** :
-  - Date et heure
-  - WPM, précision, temps
-  - Difficulté et mode de jeu
-  - Langue utilisée
+### Leaderboard
+
+- Best WPM and best accuracy records
+- History of the last 50 games
+- Detailed statistics: date and time, WPM, accuracy, elapsed time, difficulty,
+  mode and language
 
 ## 🚀 Installation
 
-### Prérequis
-
-- Python 3.7 ou supérieur
-- tkinter (généralement inclus avec Python)
-
-### Installation Standard
+**Requirements:** Python 3.7 or newer, with Tkinter (usually bundled with Python).
 
 ```bash
-# Cloner ou télécharger le projet
-cd ColinceMethodToTextFast
-
-# Installer les dépendances (optionnel pour les sons)
 pip install -r requirements.txt
-
-# Lancer le jeu
 python typing_game.py
 ```
 
-### Installation avec Effets Sonores (Recommandé)
-
-Pour profiter des meilleurs effets sonores :
+For the best sound effects, install pygame:
 
 ```bash
 pip install pygame numpy
 ```
 
-Le jeu fonctionnera sans pygame, mais avec des sons système basiques.
+The game runs without pygame, falling back to basic system sounds.
 
-## 🎯 Comment Jouer
+## 🎯 How to play
 
-1. **Lancer le jeu** : `python typing_game.py`
+1. **Start the game** — `python typing_game.py`
+2. **Set your preferences** — difficulty (Easy, Medium, Hard), language (English,
+   French), theme (Dark, Light, Neon, Retro) and mode (Practice, Challenge)
+3. **Click "Start Game"** — a phrase appears
+4. **Type word by word** — the current word is highlighted in blue. Type it
+   exactly: the text turns green when correct and red when incorrect. Once a word
+   is right the field clears and the next word is highlighted automatically.
+5. **See your results** — after each phrase in Practice mode, or at the end of
+   the run in Challenge mode
+6. **Check the leaderboard** — your best scores are saved automatically
 
-2. **Configurer vos préférences** :
-   - Choisissez la **difficulté** (Easy, Medium, Hard)
-   - Sélectionnez la **langue** (English, French)
-   - Choisissez un **thème** (Dark, Light, Neon, Retro)
-   - Sélectionnez le **mode** (Practice, Challenge)
-
-3. **Démarrer** :
-   - Cliquez sur "Start Game"
-   - Une phrase s'affiche
-
-4. **Taper mot par mot** :
-   - Le premier mot est **surligné en bleu** (mot actuel)
-   - Tapez exactement ce mot
-   - Le texte devient **vert** si correct, **rouge** si incorrect
-   - Quand le mot est correct → il devient **vert**, le champ se vide
-   - Le mot suivant se surligne automatiquement
-   - Continuez jusqu'à compléter toute la phrase
-   - Écoutez les sons de feedback à chaque mot !
-
-5. **Résultats** :
-   - En mode Practice : voir les résultats après chaque phrase
-   - En mode Challenge : continuer jusqu'à la fin du temps
-
-6. **Leaderboard** :
-   - Cliquez sur "Leaderboard" pour voir votre historique
-   - Vos meilleurs scores sont enregistrés automatiquement
-
-## 📁 Structure du Projet
+## 📁 Project structure
 
 ```
-ColinceMethodToTextFast/
-│
-├── typing_game.py          # Programme principal du jeu
-├── sound_effects.py        # Gestionnaire d'effets sonores
-├── phrases.json            # Base de données de phrases
-├── scores.json            # Sauvegarde des scores (créé automatiquement)
-├── requirements.txt        # Dépendances Python
-├── README.md              # Ce fichier
-├── CHANGELOG.md           # Historique des modifications
-├── QUICK_START.md         # Guide de démarrage rapide
-├── LICENSE                # Licence MIT
-├── run.sh                 # Launcher Mac/Linux
-└── run.bat                # Launcher Windows
+.
+├── typing_game.py          # Main game
+├── sound_effects.py        # Sound effect manager
+├── phrases.json            # Phrase database
+├── scores.json             # Saved scores (created automatically)
+├── requirements.txt        # Python dependencies
+├── CHANGELOG.md            # Version history
+├── LICENSE                 # MIT licence
+├── run.sh                  # Launcher for macOS/Linux
+└── run.bat                 # Launcher for Windows
 ```
 
-## 🎨 Personnalisation
+## 🎨 Customising
 
-### Ajouter des Phrases
+### Adding phrases
 
-Modifiez le fichier `phrases.json` pour ajouter vos propres phrases :
+Edit `phrases.json`:
 
 ```json
 {
   "easy": [
-    "Votre phrase facile ici.",
-    "Une autre phrase."
+    "Your easy phrase here.",
+    "Another phrase."
   ],
   "medium": [
-    "Phrase de difficulté moyenne avec ponctuation."
+    "A medium-difficulty phrase, with punctuation."
   ],
   "hard": [
-    "Une phrase longue et complexe pour tester votre vitesse et précision."
+    "A long and complex phrase to test both your speed and your accuracy."
   ]
 }
 ```
 
-### Modifier les Thèmes
+### Adding themes
 
-Dans `typing_game.py`, cherchez la méthode `setup_theme()` pour personnaliser les couleurs :
+In `typing_game.py`, look for the `setup_theme()` method:
 
 ```python
 self.themes = {
-    "votre_theme": {
-        "bg": "#couleur_fond",
-        "fg": "#couleur_texte",
-        "accent": "#couleur_accent",
-        "success": "#couleur_succes",
-        "error": "#couleur_erreur",
-        "secondary": "#couleur_secondaire"
+    "your_theme": {
+        "bg": "#background_colour",
+        "fg": "#text_colour",
+        "accent": "#accent_colour",
     }
 }
 ```
 
-## 📊 Métriques de Performance
+## 📜 Licence
 
-### WPM (Words Per Minute)
-- Calcul : `(nombre de mots / temps en secondes) × 60`
-- Indicateur principal de vitesse de frappe
-
-### Précision (Accuracy)
-- Calcul : `(caractères corrects / total caractères) × 100`
-- Mesure la qualité de la frappe
-
-### Score Challenge
-- En mode Challenge : somme des WPM de toutes les phrases tapées
-- Plus vous tapez de phrases rapidement, plus votre score est élevé
-
-## 🎯 Conseils pour S'améliorer
-
-1. **Commencez facile** : Débutez avec le niveau Easy
-2. **Posture** : Gardez une bonne posture et position des mains
-3. **Regardez l'écran** : Ne regardez pas le clavier
-4. **Régularité** : Pratiquez régulièrement (10-15 min/jour)
-5. **Précision d'abord** : Privilégiez la précision à la vitesse
-6. **Mode Challenge** : Utilisez-le pour vous tester
-7. **Analysez vos stats** : Identifiez vos points faibles
-
-## 🐛 Dépannage
-
-### Le jeu ne démarre pas
-- Vérifiez que Python 3.7+ est installé : `python --version`
-- Vérifiez que tkinter est disponible : `python -c "import tkinter"`
-
-### Pas de sons
-- Normal si pygame n'est pas installé
-- Installez pygame : `pip install pygame numpy`
-
-### phrases.json introuvable
-- Assurez-vous d'être dans le bon répertoire
-- Le fichier phrases.json doit être dans le même dossier que typing_game.py
-
-### Erreur avec les scores
-- Le fichier scores.json sera créé automatiquement
-- Si problème persistant, supprimez scores.json (sera recréé)
-
-## 🔄 Mises à Jour Futures Possibles
-
-- [ ] Mode multijoueur en ligne
-- [ ] Graphiques d'évolution de la vitesse
-- [ ] Analyse des mots les plus souvent mal tapés
-- [ ] Support de plus de langues (espagnol, allemand, etc.)
-- [ ] Leaderboard en ligne
-- [ ] Personnalisation complète de l'interface
-- [ ] Mode "typing game" avec des obstacles
-- [ ] Support des layouts de clavier (AZERTY, QWERTY, etc.)
-
-## 📝 Licence
-
-Ce projet est sous licence MIT. Vous êtes libre de l'utiliser, le modifier et le distribuer.
-
-## 👨‍💻 Auteur
-
-Créé avec ❤️ pour améliorer les compétences en dactylographie.
-
-## 🙏 Remerciements
-
-Merci d'utiliser Speed Typing Master ! N'hésitez pas à partager vos suggestions et commentaires.
+MIT — see [LICENSE](LICENSE).
 
 ---
 
-**Bonne frappe ! ⌨️✨**
+**Author:** Colince Tcheussieu Mendji
